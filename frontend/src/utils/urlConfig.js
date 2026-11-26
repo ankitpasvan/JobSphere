@@ -2,7 +2,7 @@ const normalizeUrl = (value) => value.replace(/\/+$/, "");
 
 const isLocalhostHost = (host) => host === "localhost" || host === "127.0.0.1";
 
-const RENDER_API_URL = "https://job-portal-talentbridge.onrender.com/api";
+const RENDER_API_URL = "https://job-portal-talentbridge-pkm2.onrender.com/api";
 
 export const getApiBaseUrl = () => {
   // 1. Pehle env var check karo — localhost pe bhi, production pe bhi.
