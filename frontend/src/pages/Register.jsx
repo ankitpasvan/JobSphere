@@ -49,21 +49,25 @@ const Register = () => {
     setLoading(true);
 
     try {
-      const registerData = {
-        name: formData.name,
-        email: formData.email,
-        password: formData.password,
-        phone: formData.phone,
-        role: formData.role,
-      };
+    const registerData = {
+  name: formData.name.trim(),
+  email: formData.email.trim().toLowerCase(),
+  password: formData.password,
+  phone: formData.phone.trim(),
+  role: formData.role,
+};
 
-      if (formData.role === 'recruiter') {
-        registerData.company = {
-          name: formData.companyName,
-          website: formData.companyWebsite,
-          location: formData.companyLocation,
-        };
-      }
+if (formData.role === 'recruiter') {
+  registerData.company = {
+    name: formData.companyName.trim(),
+    website: formData.companyWebsite.trim()
+      ? (formData.companyWebsite.trim().startsWith('http')
+          ? formData.companyWebsite.trim()
+          : `https://${formData.companyWebsite.trim()}`)
+      : '',
+    location: formData.companyLocation.trim(),
+  };
+}
 
       const result = await register(registerData);
 
@@ -96,7 +100,7 @@ const Register = () => {
             alt="Office" 
             className="absolute inset-0 w-full h-full object-cover opacity-50"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
+         <div className="absolute inset-0 bg-linear-to-t from-slate-900 via-slate-900/40 to-transparent"></div>
           
           <div className="relative z-10">
             <Link to="/" className="flex items-center gap-3 mb-16 group">

@@ -42,19 +42,28 @@ export const AuthProvider = ({ children }) => {
     }
   }, []);
 
-  const fetchFreshUserData = async (authToken) => {
-    try {
-      const response = await authAPI.getMe();
-      if (response.data.user) {
-        setUser(response.data.user);
-        localStorage.setItem('user', JSON.stringify(response.data.user));
-      }
-    } catch (error) {
-      console.error('Failed to fetch fresh user data:', error);
-    } finally {
-      setLoading(false);
+const fetchFreshUserData = async (authToken) => {
+  try {
+    const timeout = new Promise((_, reject) =>
+      setTimeout(() => reject(new Error('getMe timeout')), 15000)
+    );
+    const response = await Promise.race([authAPI.getMe(), timeout]);
+    if (response.data.user) {
+      setUser(response.data.user);
+      localStorage.setItem('user', JSON.stringify(response.data.user));
     }
-  };
+  } catch (error) {
+    console.error('Failed to fetch fresh user data:', error);
+    if (error.response?.status === 401) {
+      localStorage.removeItem('user');
+      localStorage.removeItem('token');
+      setUser(null);
+      setToken(null);
+    }
+  } finally {
+    setLoading(false);
+  }
+};
 
   const login = async (email, password) => {
     try {
