@@ -1,7 +1,7 @@
 {
-  "name": "talentbridge-pro-backend",
+  "name": "jobsphere-backend",
   "version": "1.0.0",
-  "description": "Backend API for TalentBridge Pro - MERN Job Portal",
+  "description": "Backend API for JobSphere Pro - MERN Job Portal",
   "main": "server.js",
   "type": "module",
   "scripts": {

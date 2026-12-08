@@ -77,7 +77,7 @@ const ResetPassword = () => {
           <div className="relative z-10">
             <Link to="/" className="inline-flex items-center gap-2 mb-12">
               <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center font-black italic">T</div>
-              <span className="font-bold tracking-tight text-xl">TalentBridge</span>
+              <span className="font-bold tracking-tight text-xl">JobSphere</span>
             </Link>
             
             <h2 className="text-4xl font-black leading-tight mb-6 italic">
@@ -182,7 +182,7 @@ const ResetPassword = () => {
                </div>
                <h3 className="text-3xl font-black text-slate-900 tracking-tight mb-4 uppercase italic">Encryption <br />Success</h3>
                <p className="text-slate-500 font-medium mb-10 max-w-sm mx-auto leading-relaxed">
-                  Your security key has been updated across all TalentBridge nodes. Redirecting you to the main console...
+                  Your security key has been updated across all JobSphere nodes. Redirecting you to the main console...
                </p>
                <div className="w-full py-4 bg-slate-900 text-white font-black rounded-2xl shadow-xl hover:bg-black transition-all uppercase tracking-widest text-sm text-center">
                   Routing Initialized

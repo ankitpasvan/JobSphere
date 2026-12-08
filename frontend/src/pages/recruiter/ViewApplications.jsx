@@ -20,7 +20,7 @@ const ViewApplications = ({ defaultJobId }) => {
     title: 'Technical Interview',
     date: '',
     time: '',
-    location: 'Video Call (TalentBridge)',
+    location: 'Video Call (JobSphere)',
   });
 
   useEffect(() => {
@@ -136,7 +136,7 @@ const ViewApplications = ({ defaultJobId }) => {
           title: interview.title || 'Technical Interview',
           date: dateStr,
           time: timeStr,
-          location: interview.location || 'Video Call (TalentBridge)',
+          location: interview.location || 'Video Call (JobSphere)',
         });
         setIsRescheduling(true);
         setExistingInterviewId(interviewId);
@@ -151,7 +151,7 @@ const ViewApplications = ({ defaultJobId }) => {
         title: 'Technical Interview',
         date: '',
         time: '',
-        location: 'Video Call (TalentBridge)',
+        location: 'Video Call (JobSphere)',
       });
       setIsRescheduling(false);
       setExistingInterviewId(null);

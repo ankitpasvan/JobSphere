@@ -66,9 +66,9 @@ const Login = () => {
           <div className="relative z-10">
             <Link to="/" className="flex items-center gap-3 mb-12 group">
               <div className="w-10 h-10 bg-white shadow-xl rounded-xl flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110">
-                <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
               </div>
-              <span className="font-bold text-2xl tracking-tight">TalentBridge</span>
+              <span className="font-bold text-2xl tracking-tight">JobSphere</span>
             </Link>
             
             <h2 className="text-4xl font-bold leading-tight mb-6">
@@ -101,9 +101,9 @@ const Login = () => {
           <div className="mb-10">
             <h1 className="text-3xl font-bold text-slate-900 tracking-tight lg:hidden mb-8 flex items-center gap-3">
               <div className="w-10 h-10 bg-white shadow-md border border-slate-100 rounded-xl flex items-center justify-center overflow-hidden">
-                <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
               </div>
-              TalentBridge
+              JobSphere
             </h1>
             <h3 className="text-2xl font-bold text-slate-900 mb-2">Sign In</h3>
             <p className="text-slate-500 font-medium">

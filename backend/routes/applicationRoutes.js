@@ -15,7 +15,7 @@ import { protect, authorize } from '../middleware/auth.js';
 const router = express.Router();
 
 /**
- * [TalentBridge Intelligence Routes]
+ * [JobSphere Intelligence Routes]
  */
 
 // AI analysis route (Candidate)

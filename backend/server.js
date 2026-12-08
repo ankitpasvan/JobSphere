@@ -221,6 +221,6 @@ app.use((err, req, res, next) => {
 const PORT = process.env.PORT || 5000;
 server.listen(PORT, () => {
   console.log(
-    `>>> TalentBridge API running on port ${PORT} | ENV: ${process.env.NODE_ENV || "development"}`,
+    `>>> JobSphere API running on port ${PORT} | ENV: ${process.env.NODE_ENV || "development"}`,
   );
 });

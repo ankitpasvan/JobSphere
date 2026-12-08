@@ -105,9 +105,9 @@ if (formData.role === 'recruiter') {
           <div className="relative z-10">
             <Link to="/" className="flex items-center gap-3 mb-16 group">
               <div className="w-10 h-10 bg-white shadow-xl rounded-xl flex items-center justify-center overflow-hidden transition-transform group-hover:scale-110">
-                <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
               </div>
-              <span className="font-bold text-2xl tracking-tight text-white">TalentBridge</span>
+              <span className="font-bold text-2xl tracking-tight text-white">JobSphere</span>
             </Link>
             
             <h2 className="text-4xl font-bold leading-tight mb-8">
@@ -139,7 +139,7 @@ if (formData.role === 'recruiter') {
 
           <div className="relative z-10 pt-12 border-t border-slate-800">
             <div className="flex items-center gap-4">
-              <p className="text-sm font-semibold text-slate-400">Join thousands of professionals already on TalentBridge.</p>
+              <p className="text-sm font-semibold text-slate-400">Join thousands of professionals already on JobSphere.</p>
             </div>
           </div>
         </div>
@@ -149,9 +149,9 @@ if (formData.role === 'recruiter') {
           <div className="mb-10 lg:text-left">
             <h1 className="text-3xl font-bold text-slate-900 tracking-tight lg:hidden mb-12 flex items-center gap-3">
               <div className="w-10 h-10 bg-white shadow-md border border-slate-100 rounded-xl flex items-center justify-center overflow-hidden">
-                 <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                 <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
               </div>
-              TalentBridge
+              JobSphere
             </h1>
             <h3 className="text-3xl font-bold text-slate-900 mb-2">Create Account</h3>
             <p className="text-slate-500 font-medium">
@@ -281,7 +281,7 @@ if (formData.role === 'recruiter') {
                       value={formData.companyName}
                       onChange={handleChange}
                       className="w-full pl-12 pr-4 py-3.5 bg-white border border-blue-200 rounded-xl focus:border-blue-600 focus:ring-4 focus:ring-blue-50 outline-none transition-all font-medium placeholder:font-normal"
-                      placeholder="e.g. TalentBridge Inc."
+                      placeholder="e.g. JobSphere Inc."
                     />
                   </div>
                 </div>

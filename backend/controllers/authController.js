@@ -368,9 +368,9 @@ export const forgotPassword = async (req, res) => {
 
     const transporter = getTransporter();
     await transporter.sendMail({
-      from: `"TalentBridge Security" <${process.env.GMAIL_USER}>`,
+      from: `"JobSphere Security" <${process.env.GMAIL_USER}>`,
       to: email,
-      subject: "Your TalentBridge Password Reset Code",
+      subject: "Your JobSphere Password Reset Code",
       html: `
         <div style="font-family: 'Inter', sans-serif; background: #f8fafc; padding: 40px; border: 1px solid #e2e8f0; border-radius: 2rem; max-width: 500px; margin: auto;">
           <h1 style="color: #0f172a; font-weight: 900; letter-spacing: -2px; margin: 0 0 8px;">Talent<span style="color: #2563eb">Bridge</span></h1>

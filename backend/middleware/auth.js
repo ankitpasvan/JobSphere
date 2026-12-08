@@ -2,7 +2,7 @@ import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
 
 /**
- * [TalentBridge Security Protocol]
+ * [JobSphere Security Protocol]
  * Middleware to verify JWT identity nodes and grant access to privileged terminal routes.
  */
 export const protect = async (req, res, next) => {
@@ -49,7 +49,7 @@ export const protect = async (req, res, next) => {
 };
 
 /**
- * [TalentBridge Security Protocol]
+ * [JobSphere Security Protocol]
  * Middleware to grant access based on user roles (RBAC).
  * @param  {...string} roles - Permitted roles (candidate, recruiter)
  */

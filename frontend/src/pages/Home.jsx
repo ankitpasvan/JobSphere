@@ -254,7 +254,7 @@ const Home = () => {
                   <span className="inline-block py-1 pr-4 mb-4 border-r-2 border-blue-600 text-blue-600 font-black text-xs uppercase tracking-widest">Recruiter View</span>
                   <h2 className="text-4xl md:text-5xl font-black text-slate-900 leading-[1.1] mb-6">Empower Your Hiring Engine.</h2>
                   <p className="text-slate-600 font-medium text-lg leading-relaxed mb-8">
-                     Leverage the TalentBridge AI Sync Score to cut through the noise. Identify top 1% candidates instantly and connect via our live scheduler.
+                     Leverage the JobSphere AI Sync Score to cut through the noise. Identify top 1% candidates instantly and connect via our live scheduler.
                   </p>
                   <div className="grid grid-cols-2 gap-6">
                      <div className="space-y-2">

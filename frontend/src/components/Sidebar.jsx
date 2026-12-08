@@ -45,7 +45,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
           </div>
           {!collapsed && (
             <span className="font-black text-xl text-slate-900 tracking-tighter">
-              TalentBridge
+              JobSphere
             </span>
           )}
         </Link>

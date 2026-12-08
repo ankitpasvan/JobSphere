@@ -95,7 +95,7 @@ const PostJob = () => {
         toast.success('Job Posting Updated Successfully');
       } else {
         await jobAPI.createJob(processedData);
-        toast.success('Job Published to TalentBridge');
+        toast.success('Job Published to JobSphere');
       }
       navigate('/recruiter/jobs');
     } catch (error) {

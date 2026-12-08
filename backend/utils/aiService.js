@@ -23,7 +23,7 @@ const getGeminiClient = () => {
 };
 
 /**
- * [TalentBridge Intelligence Protocol]
+ * [JobSphere Intelligence Protocol]
  * Extracts raw text from a base64 encoded PDF using Google Gemini (PDF-Vision-Text).
  */
 export const extractTextFromPdf = async (base64Pdf) => {
@@ -103,7 +103,7 @@ export const analyzeProfile = async (profileData) => {
 };
 
 /**
- * [TalentBridge Intelligence Protocol]
+ * [JobSphere Intelligence Protocol]
  * Matches a candidate's profile against a specific job description using Groq AI.
  */
 export const matchWithJob = async (candidateData, jobData) => {

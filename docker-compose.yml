@@ -4,7 +4,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: talentbridge-api
+    container_name: jobsphere-api
     ports:
       - "5000:5000"
     env_file:
@@ -13,22 +13,22 @@ services:
       - NODE_ENV=production
     restart: unless-stopped
     networks:
-      - talentbridge_network
+      - jobsphere_network
 
   # Frontend Client Service
   frontend:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: talentbridge-client
+    container_name: jobsphere-client
     ports:
       - "80:80"
     depends_on:
       - backend
     restart: unless-stopped
     networks:
-      - talentbridge_network
+      - jobsphere_network
 
 networks:
-  talentbridge_network:
+  jobsphere_network:
     driver: bridge

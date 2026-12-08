@@ -16,9 +16,9 @@ const Footer = () => {
           <div className="lg:col-span-4 max-w-sm">
             <Link to="/" className="inline-flex items-center gap-3 mb-8 group">
               <div className="w-10 h-10 bg-white shadow-xl rounded-xl flex items-center justify-center transition-transform group-hover:scale-110 overflow-hidden">
-                <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
               </div>
-              <span className="text-2xl font-black tracking-tighter text-white">TalentBridge <span className="text-blue-500 italic">Pro</span></span>
+              <span className="text-2xl font-black tracking-tighter text-white">JobSphere <span className="text-blue-500 italic">Pro</span></span>
             </Link>
             <p className="text-slate-400 text-lg leading-relaxed mb-10 font-medium">
               The premier ecosystem for high-stakes talent acquisition. We connect the world's most innovative organizations with the top 1% of technical talent.
@@ -74,7 +74,7 @@ const Footer = () => {
                   </div>
                   <div>
                     <p className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-0.5">Secure Email</p>
-                    <span className="text-slate-200 text-sm font-bold">ops@talentbridge.pro</span>
+                    <span className="text-slate-200 text-sm font-bold">ops@jobsphere.pro</span>
                   </div>
                 </li>
                 <li className="flex items-center gap-4 group">
@@ -104,7 +104,7 @@ const Footer = () => {
         <div className="pt-12 border-t border-slate-800/60 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex flex-col md:flex-row items-center gap-6">
             <p className="text-slate-500 text-xs font-black uppercase tracking-widest">
-              &copy; {new Date().getFullYear()} TalentBridge Ecosystem Inc.
+              &copy; {new Date().getFullYear()} JobSphere Ecosystem Inc.
             </p>
             <div className="flex gap-4">
               <span className="px-2 py-1 bg-slate-800/50 rounded text-[9px] font-black text-slate-400 border border-slate-700/50">V4.0.0-PRO</span>

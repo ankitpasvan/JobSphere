@@ -334,7 +334,7 @@ const Navbar = () => {
             <Link to="/" className={`group flex items-center gap-2.5 outline-none`}>
               <div className="relative">
                 <div className="w-10 h-10 bg-white shadow-md border border-slate-100 rounded-xl overflow-hidden flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                  <img src={logo} alt="TalentBridge Logo" className="w-full h-full object-contain p-1" />
+                  <img src={logo} alt="JobSphere Logo" className="w-full h-full object-contain p-1" />
                 </div>
                 <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-emerald-500 border-2 border-white rounded-full shadow-sm"></div>
               </div>
@@ -574,7 +574,7 @@ const Navbar = () => {
                   className="block px-6 py-4 text-white bg-blue-600 text-center font-bold tracking-tight rounded-2xl shadow-xl shadow-blue-500/20"
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  Join TalentBridge
+                  Join JobSphere
                 </Link>
               </div>
             )}

@@ -77,7 +77,7 @@ const CandidateDashboard = () => {
        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6 py-2">
           <div className="space-y-1">
              <h2 className="text-3xl font-bold text-slate-900 tracking-tight">Welcome back, {user?.name?.split(' ')[0] || 'Explorer'} 👋</h2>
-             <p className="text-slate-500 text-sm font-medium">Tracking your trajectory at <span className="text-blue-600">{(typeof user?.company === 'object' ? user?.company?.name : user?.company) || 'TalentBridge Intelligence'}</span></p>
+             <p className="text-slate-500 text-sm font-medium">Tracking your trajectory at <span className="text-blue-600">{(typeof user?.company === 'object' ? user?.company?.name : user?.company) || 'JobSphere Intelligence'}</span></p>
           </div>
           <div className="flex items-center gap-3">
              <span className="text-[10px] font-bold text-slate-400 uppercase tracking-[0.2em] bg-slate-100 px-4 py-2 rounded-xl border border-slate-200">System Ready</span>

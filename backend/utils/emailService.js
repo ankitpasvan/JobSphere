@@ -10,7 +10,7 @@ const sendEmail = async (options) => {
   });
 
   const mailOptions = {
-    from: `"TalentBridge Recruiting" <${process.env.GMAIL_USER}>`,
+    from: `"JobSphere Recruiting" <${process.env.GMAIL_USER}>`,
     to: options.email,
     subject: options.subject,
     html: options.html,
@@ -27,11 +27,11 @@ export const sendStatusUpdateEmail = async (candidateEmail, candidateName, jobTi
     case 'Shortlisted':
       subject = `Good News! Your application for ${jobTitle} has been Shortlisted!`;
       message = `<p>Hi ${candidateName},</p>
-                 <p>Congratulations! Your application for <strong>${jobTitle}</strong> at TalentBridge has been <strong>Shortlisted</strong> by ${recruiterName}.</p>
+                 <p>Congratulations! Your application for <strong>${jobTitle}</strong> at JobSphere has been <strong>Shortlisted</strong> by ${recruiterName}.</p>
                  <p>We will be in touch with you soon regarding the next steps.</p>`;
       break;
     case 'Interview Scheduled':
-      subject = `Interview Invitation: ${jobTitle} at TalentBridge`;
+      subject = `Interview Invitation: ${jobTitle} at JobSphere`;
       message = `<p>Hi ${candidateName},</p>
                  <p>Great news! An interview has been scheduled for your application for <strong>${jobTitle}</strong>.</p>
                  <p>Please check your dashboard for the meeting link and details.</p>`;
@@ -56,11 +56,11 @@ export const sendStatusUpdateEmail = async (candidateEmail, candidateName, jobTi
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: auto; padding: 30px; border: 1px solid #eee; border-radius: 20px;">
-      <h2 style="color: #2563eb; font-weight: 800; text-transform: uppercase; letter-spacing: -0.5px;">TalentBridge Pro</h2>
+      <h2 style="color: #2563eb; font-weight: 800; text-transform: uppercase; letter-spacing: -0.5px;">JobSphere Pro</h2>
       <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
       ${message}
       <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
-      <p style="font-size: 12px; color: #94a3b8;">This is an automated notification from TalentBridge Career System.</p>
+      <p style="font-size: 12px; color: #94a3b8;">This is an automated notification from JobSphere Career System.</p>
     </div>
   `;
 
@@ -95,14 +95,14 @@ export const sendMeetingStartEmail = async (candidateEmail, candidateName, jobTi
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: auto; padding: 30px; border: 1px solid #eee; border-radius: 20px;">
-      <h2 style="color: #2563eb; font-weight: 800; text-transform: uppercase; letter-spacing: -0.5px;">TalentBridge Pro</h2>
+      <h2 style="color: #2563eb; font-weight: 800; text-transform: uppercase; letter-spacing: -0.5px;">JobSphere Pro</h2>
       <div style="background: #fee2e2; border-left: 4px solid #ef4444; padding: 15px; margin: 20px 0; border-radius: 4px;">
         <p style="margin: 0; color: #991b1b; font-weight: 600;">🔴 LIVE INTERVIEW STARTING NOW</p>
       </div>
       <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
       ${message}
       <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
-      <p style="font-size: 12px; color: #94a3b8;">This is an automated notification from TalentBridge Career System.</p>
+      <p style="font-size: 12px; color: #94a3b8;">This is an automated notification from JobSphere Career System.</p>
     </div>
   `;
 

@@ -48,7 +48,7 @@ A MERN stack job portal web application with role-based authentication for candi
 ## Project Structure
 
 ```
-talentbridge-pro/
+jobsphere/
 ├── backend/
 │   ├── config/
 │   │   └── db.js
@@ -135,7 +135,7 @@ cp .env.example .env
 4. Update the `.env` file with your configuration:
 ```env
 PORT=5000
-MONGODB_URI=mongodb://localhost:27017/talentbridge-pro
+MONGODB_URI=mongodb://localhost:27017/jobsphere
 JWT_SECRET=your_secret_key_here
 JWT_EXPIRE=7d
 FRONTEND_URL=http://localhost:5173
@@ -299,8 +299,8 @@ This project is licensed under the MIT License.
 
 ## Support
 
-For support, email support@talentbridgepro.com or create an issue in the repository.
+For support, email support@jobsphere.com or create an issue in the repository.
 
 ---
 
-**TalentBridge Pro** - Connecting Talent with Opportunities 🌉
+**JobSphere Pro** - Connecting Talent with Opportunities 🌉
